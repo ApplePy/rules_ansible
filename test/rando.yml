@@ -1,0 +1,4 @@
+- name: Rando
+  ansible.builtin.debug:
+    msg:
+      - "I am Rando"

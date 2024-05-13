@@ -1,0 +1,10 @@
+- name: Main
+  ansible.builtin.debug:
+    msg:
+      - I am main
+- include_tasks: helper.yml
+  vars:
+    path: relative
+- include_tasks: test/roles/test_role/tasks/helper.yml
+  vars:
+    path: workspace_root

@@ -1,0 +1,4 @@
+- name: Helper
+  ansible.builtin.debug:
+    msg:
+      - "I am helper from {{path}}"

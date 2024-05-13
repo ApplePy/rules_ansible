@@ -1,0 +1,15 @@
+- name: Test
+  hosts: localhost
+  tasks:
+    - ansible.builtin.debug:
+        msg: "It's alliiiveeeee!"
+
+- name: Test
+  hosts: localhost
+  roles:
+    - test_role
+
+- name: Test
+  hosts: localhost
+  roles:
+    - test/roles/test_role
